@@ -2,6 +2,11 @@
 
 A responsive admin dashboard built with **React 18 + TypeScript (strict)**, **Vite**, **MUI v5**, **Recharts**, and **React Router v6**. All data is mocked locally in `src/data/mock.ts` behind typed interfaces (`src/data/types.ts`) so it can later be swapped for real API calls without touching UI code.
 
+
+## Demo Website
+[Business Analytics Dashboard](https://saas-admin-dashboard-sample.netlify.app/)
+
+
 ## Getting started
 
 ```bash
